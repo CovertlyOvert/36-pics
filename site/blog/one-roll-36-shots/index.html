@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One roll, 36 shots: a camera app that makes you wait</title>
+<meta name="description" content="Why I built 36 Pics, a film-style camera app where you shoot one roll of 36 and wait for it to develop.">
+<link rel="canonical" href="https://36pics.toormai.com/blog/one-roll-36-shots/">
+<link rel="icon" type="image/png" href="../../img/icon-192.png">
+<link rel="apple-touch-icon" href="../../img/icon-192.png">
+<meta property="og:title" content="One roll, 36 shots: a camera app that makes you wait">
+<meta property="og:description" content="Why I built 36 Pics, a film-style camera app where you shoot one roll of 36 and wait for it to develop.">
+<meta property="og:image" content="https://36pics.toormai.com/img/icon-512.png">
+<meta name="theme-color" content="#FAF3E0">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../"><img src="../../img/icon-192.png" alt="" width="36" height="36"><span>36 Pics</span></a>
+  <nav><a href="../../blog/one-roll-36-shots/">Story</a><a href="../../support/">Support</a><a href="../../privacy/">Privacy</a></nav>
+</header>
+<main>
+<article class="doc"><h1>One roll, 36 shots: a camera app that makes you wait</h1>
+<p><strong>3 December 2026</strong> · Ankit Anurag</p>
+<p>My phone holds thousands of photos and I rarely look at any of them. Taking a picture costs nothing, so I take ten of the same thing and never choose. A disposable film camera worked the other way. You had 24 or 36 frames, every one counted, and you didn't see the result until days later.</p>
+<p>36 Pics is that idea as an app. You load a roll, shoot up to 36 exposures, and then the roll has to develop before you can look at a single photo.</p>
+<h2>How it works</h2>
+<ul><li><strong>Load film.</strong> Name the roll and pick a film stock.</li><li><strong>Shoot.</strong> A plain viewfinder with tap to focus, pinch to zoom, flash and a front or back camera. A frame counter shows what you have left.</li><li><strong>Develop.</strong> When the roll is done, it is sealed. You choose how long the wait is, from 15 seconds to a week, and the countdown keeps running while the app is closed.</li><li><strong>Relive.</strong> A developed roll opens as a grid of polaroid prints. Save them to Photos if you want to keep them.</li></ul>
+<p>There is no retaking or deleting a single frame. A blurry shot stays in the roll, which is part of the point.</p>
+<h2>The look is baked in</h2>
+<p>Three film stocks: <strong>Classic</strong> (warm and contrasty), <strong>Noir</strong> (black and white, deep shadows) and <strong>Faded '70s</strong> (low contrast, a warm cast). The look is applied to each photo as you take it, not as a filter afterwards, so you can't undo it. You can switch stock halfway through a roll, and the roll is then labelled Mixed.</p>
+<p>There are two themes as well: Vintage, cream and brown like a photo album, and Darkroom, near-black with a safelight red.</p>
+<h2>Private by design</h2>
+<p>My day job is security, so the privacy design came first. The safest data is the data you never collect.</p>
+<ul><li>No accounts, no ads, no analytics, no third-party SDKs.</li><li>The release builds ask for no internet permission, so there is nothing to send even by accident.</li><li>Photos live in the app's private storage. They only reach your Photos library when you tap <strong>Save to Photos</strong>, and the app asks for add-only access, not for permission to read your library.</li><li>The only other permission is the camera.</li></ul>
+<p>That is why the App Store privacy label and the Google Play data safety form both say the same thing: data not collected. The full policy is short enough to read: <a href="../../privacy/">privacy policy</a>.</p>
+<h2>How it was built</h2>
+<p>36 Pics is written in Flutter, so one codebase ships to both iPhone and Android. I built it in pair with an AI coding assistant, Claude Code, which was useful for the tedious parts: release signing, store assets and compliance paperwork. The product decisions, the film-camera constraints and the taste calls were mine.</p>
+<h2>What's next</h2>
+<p>I'm running a small beta with friends and family before the App Store and Google Play launches. If you would like to try it, or you have feedback, get in touch through the <a href="../../support/">support page</a>.</p>
+<p>The point of the app is to take fewer photos and look at them properly.</p></article>
+</main>
+<footer>
+  <p>&copy; 2026 Ankit Anurag. 36 Pics collects no data.</p>
+  <p><a href="../../privacy/">Privacy policy</a> &middot; <a href="../../support/">Support</a></p>
+</footer>
+</body>
+</html>
