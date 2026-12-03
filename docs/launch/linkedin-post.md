@@ -21,8 +21,6 @@ A few things I cared about:
 
 The security person in me made privacy the first design decision rather than the last. If the app never has your data, there is nothing to leak.
 
-I built it with an AI coding assistant doing the heavy lifting on release signing, store assets and compliance paperwork. The taste calls were mine.
-
 Looking for 10 to 15 friends to beta test before it hits the App Store and Google Play. Comment or DM if you want in.
 
 Link to the full story in the comments.
@@ -67,4 +65,4 @@ App is 36 Pics. Beta testers wanted. Link in comments.
 - Add one personal line in Draft A about why you wanted this (for example a trip, a disposable camera you remember). Real detail beats the generic hook.
 - Check the site is live and that `privacy@` and `support@` actually forward.
 - Don't promise a launch date. "Beta now, store launch after" is safe.
-- Tag nobody unless you mean to. Disclosing the AI-assisted build is your call; Draft A does, delete that paragraph if you'd rather not.
+- Tag nobody unless you mean to.

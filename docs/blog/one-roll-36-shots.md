@@ -34,7 +34,7 @@ That is why the App Store privacy label and the Google Play data safety form bot
 
 ## How it was built
 
-36 Pics is written in Flutter, so one codebase ships to both iPhone and Android. I built it in pair with an AI coding assistant, Claude Code, which was useful for the tedious parts: release signing, store assets and compliance paperwork. The product decisions, the film-camera constraints and the taste calls were mine.
+36 Pics is written in Flutter, so one codebase ships to both iPhone and Android.
 
 ## What's next
 
