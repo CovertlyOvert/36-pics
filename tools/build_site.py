@@ -97,7 +97,7 @@ def page(path, title, description, body, depth):
 <body>
 <header class="top">
   <a class="brand" href="{up or './'}"><img src="{up}img/icon-192.png" alt="" width="36" height="36"><span>36 Pics</span></a>
-  <nav><a href="{up}support/">Support</a><a href="{up}privacy/">Privacy</a></nav>
+  <nav><a href="{up}blog/one-roll-36-shots/">Story</a><a href="{up}support/">Support</a><a href="{up}privacy/">Privacy</a></nav>
 </header>
 <main>
 {body}
@@ -192,7 +192,7 @@ to Photos first.</p>
 
 
 def build():
-    for sub in ('privacy', 'support', 'img', 'fonts'):
+    for sub in ('privacy', 'support', 'blog/one-roll-36-shots', 'img', 'fonts'):
         os.makedirs(os.path.join(SITE, sub), exist_ok=True)
 
     # images
@@ -212,9 +212,13 @@ def build():
     with open(os.path.join(ROOT, 'docs/privacy-policy.md'), encoding='utf-8') as fh:
         privacy = markdown(fh.read())
 
+    with open(os.path.join(ROOT, 'docs/blog/one-roll-36-shots.md'), encoding='utf-8') as fh:
+        post = markdown(fh.read())
+
     pages = [
         ('index.html', '', '36 Pics: one roll, 36 shots', 'A minimal film-style camera. Shoot one roll of 36, let it develop, then relive it. No accounts, no ads, no tracking.', LANDING, 0),
         ('privacy/index.html', 'privacy/', 'Privacy Policy: 36 Pics', '36 Pics does not collect your data. Your photos and rolls stay on your device.', f'<article class="doc">{privacy}</article>', 1),
+        ('blog/one-roll-36-shots/index.html', 'blog/one-roll-36-shots/', 'One roll, 36 shots: a camera app that makes you wait', 'Why I built 36 Pics, a film-style camera app where you shoot one roll of 36 and wait for it to develop.', f'<article class="doc">{post}</article>', 2),
         ('support/index.html', 'support/', 'Support: 36 Pics', 'Help and contact for 36 Pics.', f'<article class="doc">{SUPPORT}</article>', 1),
     ]
     for rel, path, title, desc, body, depth in pages:

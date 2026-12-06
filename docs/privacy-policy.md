@@ -1,6 +1,6 @@
 # Privacy Policy for 36 Pics
 
-**Effective date:** 21 November 2026
+**Effective date:** 3 December 2026
 **App:** 36 Pics (Android and iOS, app ID `com.ankit.thirtysixpics`)
 **Developer:** Ankit Anurag
 **Contact:** privacy@toormai.com
