@@ -2,9 +2,13 @@
 
 **3 December 2026** · Ankit Anurag
 
-My phone holds thousands of photos and I rarely look at any of them. Taking a picture costs nothing, so I take ten of the same thing and never choose. A disposable film camera worked the other way. You had 24 or 36 frames, every one counted, and you didn't see the result until days later.
+The first point-and-shoot camera I ever got was a gift from my parents, and it was very special to me. I remember it took a roll of 36 exposures.
 
-36 Pics is that idea as an app. You load a roll, shoot up to 36 exposures, and then the roll has to develop before you can look at a single photo.
+That limit is what made it valuable. I knew I would never get a 37th, so every frame had to be something I truly wanted to keep as a memory.
+
+Today we pull out our phones for anything and everything. Most of those photos end up in a graveyard of pictures and videos we rarely go back to. On my recent trips I've felt it: I take far more pictures than I actually wanted, and they just sit in my gallery.
+
+36 Pics is that old roll as an app. You load a roll, shoot up to 36 exposures, and then the roll has to develop before you can look at a single photo. It started as a side project, mostly for me.
 
 ## How it works
 
