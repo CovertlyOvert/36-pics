@@ -1,68 +1,52 @@
-# LinkedIn post drafts for 36 Pics
+# Launch posts for 36 Pics (as posted)
 
-Post these after the site is live at `https://36pics.toormai.com`. LinkedIn suppresses reach on posts with links in the body, so put the link in the **first comment** and say "link in comments".
+Final copy that went out on 6 December 2026, kept here to reuse or adapt. Earlier drafts (builder story, short, security angle) are in git history and are not the live versions.
 
-**Image:** a carousel of 4 screenshots works best (PDF or multi-image). Use `store-assets/ios/` files 01_home, 03_gallery, 04_developing, 06_home_darkroom. Or a single image: 03_gallery.
+**Voice:** personal side project, not a pitch. It opens with the first point-and-shoot camera (a gift from the author's parents, a roll of 36 exposures), then the problem of unlimited photos that sit in a gallery. It asks for nobody to install anything: friends can reach out and get a copy to try.
 
----
-
-## Draft A (builder story, recommended)
-
-I built a camera app that only lets you take 36 photos. Then it makes you wait to see them.
-
-It's called 36 Pics. Load a roll, shoot up to 36 exposures, and the roll has to "develop" before you can look at a single frame. You pick the wait, from 15 seconds to a week. No retakes, no deleting the blurry one.
-
-Why? My phone has thousands of photos I never look at. When a shot costs nothing, I stop choosing.
-
-A few things I cared about:
-→ Three film looks (Classic, Noir, Faded '70s) baked into each photo as you shoot
-→ No accounts, no ads, no analytics, no internet permission
-→ iPhone and Android from one Flutter codebase
-
-The security person in me made privacy the first design decision rather than the last. If the app never has your data, there is nothing to leak.
-
-Looking for 10 to 15 friends to beta test before it hits the App Store and Google Play. Comment or DM if you want in.
-
-Link to the full story in the comments.
-
-#buildinpublic #flutter #privacy #indiedev #photography
-
-**First comment:** The story, screenshots and privacy policy: https://36pics.toormai.com/blog/one-roll-36-shots/
+**Link:** https://36pics.toormai.com/blog/one-roll-36-shots/ (the blog opens with the same story, so the page matches the post that sent people there).
 
 ---
 
-## Draft B (short, punchy)
+## LinkedIn (posted)
 
-Shoot 36 photos. Then wait.
+Public post on the author's profile, with four screenshots as a grid: `store-assets/ios/` 01_home, 03_gallery, 04_developing, 06_home_darkroom.
 
-I built 36 Pics, a camera app that gives you one roll and makes it develop before you can see it. No accounts, no ads, no tracking.
+> The first point-and-shoot camera I ever got was a gift from my parents, and it was very special to me. I remember it took a roll of 36 exposures.
+>
+> That limit is what made it valuable. I knew I'd never get a 37th, so every frame had to be something I truly wanted to keep as a memory.
+>
+> Today we pull out our phones for anything and everything. Most of those photos end up in a graveyard of pictures and videos we rarely go back to. On my recent trips I've felt it: I take far more pictures than I actually wanted, and they just sit in my gallery.
+>
+> So I built a side project, 36 Pics. It's a camera app that works like that old roll. 36 exposures, and when the roll is done it has to "develop" before you can see anything. You choose the wait, from 15 seconds to a week. No retakes, no deleting the blurry one.
+>
+> It's mostly for me. I'll try to launch it on Android and iPhone, but if you'd like to use it, reach out and I'd be thrilled to give you a copy to try. No accounts, no ads, nothing leaves your phone.
+>
+> Story and screenshots in the comments.
+>
+> #sideproject #buildinpublic #photography
 
-Beta testers wanted (iPhone and Android). Comment "roll" and I'll send you the invite.
+**First comment** (the link is kept out of the post body because LinkedIn reduces reach on posts with links):
 
-Link in comments.
-
----
-
-## Draft C (security angle, if you want to land the privacy point for your network)
-
-A privacy policy should be able to say "we don't collect your data" and be true.
-
-For my side project, a film-style camera app, I made that a build constraint:
-→ no accounts or servers
-→ no third-party SDKs
-→ release builds request no internet permission
-→ photos stay in private app storage until the user taps Save, and the app asks for add-only access to the photo library
-
-Result: the App Store privacy label and Google Play data safety form both read "data not collected", and the full privacy policy fits on one screen.
-
-Data you never collect can't be breached, subpoenaed or sold. It's the cheapest control there is.
-
-App is 36 Pics. Beta testers wanted. Link in comments.
+> The story, screenshots and privacy policy: https://36pics.toormai.com/blog/one-roll-36-shots/
 
 ---
 
-## Before you post
-- Add one personal line in Draft A about why you wanted this (for example a trip, a disposable camera you remember). Real detail beats the generic hook.
-- Check the site is live and that `privacy@` and `support@` actually forward.
-- Don't promise a launch date. "Beta now, store launch after" is safe.
-- Tag nobody unless you mean to.
+## X (posted, 270 of 280 characters, link counted as 23)
+
+Posted from @covertly_overt with `store-assets/ios/03_gallery.png` attached.
+
+> The first camera I ever got was a gift from my parents. It took 36 exposures, so every shot had to count.
+>
+> Phones made photos free, and mine now sit in a gallery I rarely open. So I built 36 Pics: one roll, 36 shots, then wait for it to develop.
+>
+> https://36pics.toormai.com/blog/one-roll-36-shots/
+
+---
+
+## Reuse notes
+- **Beta replies:** Android friends can be sent the signed APK now. iPhone friends need TestFlight, which needs the Apple Developer Program, so do not promise iPhone installs before that is set up.
+- **Do not claim store listings that do not exist yet.** Both stores' privacy declarations ("data not collected") are planned, not live.
+- **When the apps are live:** reuse the first two paragraphs, then replace the "It's mostly for me" paragraph with the store links, and keep the link in the first comment.
+- **Facts to keep true:** the develop wait is 15 seconds to a week; no retakes or deleting single frames (deleting a whole roll is possible); release builds request no internet permission.
+- **Declined:** LinkedIn's Premium "boost" offer.
