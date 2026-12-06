@@ -1,6 +1,6 @@
 # 36 Pics: store listing drafts
 
-Copy and form answers for Google Play and the App Store. Character counts are checked against each store's limit. Items still open are marked **[OPEN]**; the privacy and support URLs are proposed and not live until the site in [Hosting](#hosting-the-policy-and-support-pages) is deployed.
+Copy and form answers for Google Play and the App Store. Character counts are checked against each store's limit. Items still open are marked **[OPEN]**. The privacy and support URLs are live (see [Hosting](#hosting-the-policy-and-support-pages)).
 
 ## Positioning
 
@@ -55,7 +55,7 @@ Perfect for holidays, weekend trips, parties and anyone who wants to slow down a
 
 **What's new (v1.0):** `First release. Load a roll, shoot 36, let it develop.`
 
-**Contact details to enter:** email `support@toormai.com`, website `https://36pics.toormai.com`, privacy policy URL `https://36pics.toormai.com/privacy` (all proposed until the site is live)
+**Contact details to enter:** email `support@toormai.com`, website `https://36pics.toormai.com`, privacy policy URL `https://36pics.toormai.com/privacy` (all live)
 
 ### Play Console declarations
 
@@ -103,9 +103,9 @@ Perfect for holidays, weekend trips, parties and anyone who wants to slow down a
 | Secondary category | Lifestyle **[OPEN]** | |
 | Age rating | 4+ (no objectionable content) | |
 | Copyright | `2026 Ankit Anurag` | |
-| Support URL | `https://36pics.toormai.com/support` (proposed, required) | |
+| Support URL | `https://36pics.toormai.com/support` (live, required) | |
 | Marketing URL | Optional | |
-| Privacy Policy URL | `https://36pics.toormai.com/privacy` (proposed) | |
+| Privacy Policy URL | `https://36pics.toormai.com/privacy` (live) | |
 
 **Description:** reuse the Play full description above. The App Store does not render bullets specially, but plain `•` lines read fine. Check that it is under 4000 characters.
 
@@ -178,14 +178,14 @@ You own `toormai.com` (registered with Cloudflare) and plan a portfolio there. *
 
 **The site is built.** `site/` has the landing, `/privacy` and `/support` pages. It is plain static HTML with no build step on Cloudflare. The privacy page is generated from `docs/privacy-policy.md`, so edit the policy there and run `python3 tools/build_site.py` to regenerate. The site makes no third-party requests (fonts and images are self-hosted) and ships strict security headers in `site/_headers`.
 
-**Your setup (about 15 minutes, needs your Cloudflare login). Do the email first: the policy and support page publish addresses that must work.**
+**Status: live (set up 6 December 2026).** If you ever need to rebuild it:
 
-1. **Email forwarding.** Cloudflare dashboard, `toormai.com`, Email, Email Routing, Enable (this adds the MX and SPF records for you). Add your Gmail as a destination address and click the verification link Cloudflare sends. Then add two custom addresses, `privacy@toormai.com` and `support@toormai.com`, both forwarding to that Gmail. Send a test mail to each.
-2. **Pages project.** Workers & Pages, Create, Pages, Connect to Git, pick `36-pics`. Production branch `main`, build command empty, build output directory `site`.
-3. **Custom domain.** In that project, Custom domains, add `36pics.toormai.com`. DNS is created automatically because the zone is on Cloudflare.
-4. **Check.** Open `https://36pics.toormai.com/`, `/privacy/` and `/support/`, then paste those URLs and `support@toormai.com` into the store forms.
+1. **Email forwarding.** Cloudflare dashboard, `toormai.com`, Email Routing, enable it (adds the MX, DKIM and SPF records). Add your Gmail as a destination address, then add `privacy@toormai.com` and `support@toormai.com` forwarding to it. Both are tested and working. The catch-all rule is off.
+2. **Pages project.** Project `36-pics` on Cloudflare Pages (the legacy "Pages" flow, not Workers), connected to `CovertlyOvert/36-pics` with the GitHub app limited to that one repo. Production branch `main`, build command empty, build output directory `site`.
+3. **Custom domain.** `36pics.toormai.com`, a `CNAME 36pics -> 36-pics.pages.dev` created by Cloudflare. Preview URL: `https://36-pics.pages.dev`.
+4. **Check.** `https://36pics.toormai.com/`, `/privacy/`, `/support/` and `/blog/one-roll-36-shots/` all return 200 over HTTPS.
 
-Note that Pages deploys from `main`, so the site goes live only after this branch is merged. You can also use the project's preview URL on the branch before then.
+Pages deploys from `main`, so any merged change under `site/` goes live automatically. Edit the policy in `docs/privacy-policy.md` or the blog in `docs/blog/`, run `python3 tools/build_site.py`, and commit the regenerated `site/`.
 
 Replying *from* `support@toormai.com` is not covered by Email Routing (it only receives). Reply from Gmail for now; Gmail's "Send mail as" with a Cloudflare-compatible SMTP service can be set up later if you want replies to come from the alias.
 
@@ -193,7 +193,7 @@ App Store Connect and Play Console also ask for a private account contact. That 
 
 ## Next steps
 
-1. Merge the PR, then do the four setup steps above (email first).
+1. ~~Site, email forwarding and domain~~ Done.
 2. Enrol in the Apple Developer Program ($99/year) and the Google Play Console ($25 once).
 3. Real-device Android test, then the Play closed test.
 4. Secondary App Store category **[OPEN]**, and check that the name "36 Pics: Film Roll Camera" is free on both stores.
