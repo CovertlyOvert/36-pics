@@ -111,8 +111,10 @@ class GalleryScreen extends StatelessWidget {
             Expanded(
               child: GridView.builder(
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
-                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
+                // Max cell width (not a fixed column count) so landscape gets more
+                // columns instead of a few huge, upscaled prints.
+                gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
+                  maxCrossAxisExtent: 260,
                   mainAxisSpacing: 18,
                   crossAxisSpacing: 14,
                   childAspectRatio: 0.82,
@@ -159,14 +161,22 @@ class _PolaroidPhoto extends StatelessWidget {
           children: [
             AspectRatio(
               aspectRatio: 1,
-              child: Image.file(
-                file,
-                fit: BoxFit.cover,
-                cacheWidth: 600,
-                errorBuilder: (context, error, stack) => ColoredBox(
-                  color: const Color(0xFFE8E0D0),
-                  child: const Center(child: Icon(Icons.broken_image_outlined, color: Color(0xFF8A7B6C))),
-                ),
+              // Decode at the size the print is actually shown (in physical
+              // pixels). A fixed cacheWidth looked soft once a print got wider.
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final px = (constraints.maxWidth * MediaQuery.devicePixelRatioOf(context)).round().clamp(300, 2048);
+                  return Image.file(
+                    file,
+                    fit: BoxFit.cover,
+                    cacheWidth: px,
+                    filterQuality: FilterQuality.medium,
+                    errorBuilder: (context, error, stack) => ColoredBox(
+                      color: const Color(0xFFE8E0D0),
+                      child: const Center(child: Icon(Icons.broken_image_outlined, color: Color(0xFF8A7B6C))),
+                    ),
+                  );
+                },
               ),
             ),
             Positioned(
