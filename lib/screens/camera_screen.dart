@@ -68,7 +68,11 @@ class _CameraScreenState extends State<CameraScreen> {
     }
     final controller = CameraController(
       camera,
-      ResolutionPreset.high,
+      // On Android the preset also sets the saved photo's size, and `high` is
+      // only 720p (0.9 MP), which looks soft and pixelated full-screen,
+      // especially in landscape. 4K (about 8 MP) is sharp without the very
+      // slow film-look processing a full-sensor 50 MP frame would cost.
+      Platform.isAndroid ? ResolutionPreset.ultraHigh : ResolutionPreset.high,
       enableAudio: false,
     );
     _controller = controller;
